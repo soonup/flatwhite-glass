@@ -1,0 +1,124 @@
+# Source-only theme. It is not loaded until an exact configuration rollout
+# and supported theme reload are separately reviewed and approved.
+
+Flatwhite Glass:
+  modes:
+    light:
+      card-mod-theme: "Flatwhite Glass"
+      primary-color: "#5f7764"
+      accent-color: "#b67a46"
+      primary-background-color: "#f3eee5"
+      secondary-background-color: "#ebe4d9"
+      primary-text-color: "#272821"
+      secondary-text-color: "#686b61"
+      disabled-text-color: "#989a90"
+      divider-color: "rgba(74, 78, 68, 0.14)"
+      app-header-background-color: "rgba(247, 242, 233, 0.64)"
+      app-header-text-color: "#2d3029"
+      app-header-backdrop-filter: "blur(22px) saturate(1.25)"
+      sidebar-background-color: "rgba(247, 242, 233, 0.70)"
+      sidebar-text-color: "#4e5249"
+      sidebar-icon-color: "#73786e"
+      sidebar-selected-text-color: "#26352a"
+      sidebar-selected-icon-color: "#5f7764"
+      sidebar-backdrop-filter: "blur(24px) saturate(1.25)"
+      lovelace-background: >-
+        radial-gradient(circle at 8% 2%, rgba(198, 218, 202, 0.80) 0, rgba(198, 218, 202, 0) 38%),
+        radial-gradient(circle at 92% 18%, rgba(232, 199, 164, 0.64) 0, rgba(232, 199, 164, 0) 34%),
+        linear-gradient(145deg, #f8f5ef 0%, #eee8df 52%, #e6ddd1 100%) fixed
+      ha-card-background: "rgba(255, 255, 255, 0.54)"
+      card-background-color: "rgba(255, 255, 255, 0.54)"
+      ha-card-border-radius: "24px"
+      ha-card-border-width: "1px"
+      ha-card-border-color: "rgba(255, 255, 255, 0.68)"
+      ha-card-border: "1px solid rgba(255, 255, 255, 0.68)"
+      ha-card-box-shadow: "0 18px 42px rgba(58, 52, 43, 0.10), inset 0 1px 0 rgba(255, 255, 255, 0.66)"
+      soonup-glass-filter: "blur(22px) saturate(1.30)"
+      state-icon-color: "#74796f"
+      state-icon-active-color: "#b67a46"
+      paper-item-icon-active-color: "#b67a46"
+      mush-rgb-state-light: "205, 146, 77"
+      mush-rgb-state-climate: "93, 128, 112"
+      mush-rgb-state-cover: "118, 133, 151"
+      mush-rgb-state-media-player: "151, 105, 137"
+      mush-card-primary-font-size: "15px"
+      mush-card-secondary-font-size: "13px"
+      mush-card-primary-line-height: "20px"
+      mush-card-secondary-line-height: "18px"
+      mush-chip-background: "rgba(255, 255, 255, 0.50)"
+      bubble-main-background-color: "rgba(255, 255, 255, 0.50)"
+      bubble-secondary-background-color: "rgba(255, 255, 255, 0.42)"
+      bubble-accent-color: "#5f7764"
+      bubble-border-radius: "22px"
+      bubble-icon-border-radius: "16px"
+      bubble-box-shadow: "var(--ha-card-box-shadow)"
+
+    dark:
+      card-mod-theme: "Flatwhite Glass"
+      primary-color: "#a9bda4"
+      accent-color: "#e0ad72"
+      primary-background-color: "#171511"
+      secondary-background-color: "#211e19"
+      primary-text-color: "#f2ede4"
+      secondary-text-color: "#b9b2a7"
+      disabled-text-color: "#78736b"
+      divider-color: "rgba(235, 224, 208, 0.12)"
+      app-header-background-color: "rgba(24, 21, 17, 0.62)"
+      app-header-text-color: "#f2ede4"
+      app-header-backdrop-filter: "blur(24px) saturate(1.25)"
+      sidebar-background-color: "rgba(24, 21, 17, 0.70)"
+      sidebar-text-color: "#c7c0b5"
+      sidebar-icon-color: "#989187"
+      sidebar-selected-text-color: "#f4efe6"
+      sidebar-selected-icon-color: "#b3c7ad"
+      sidebar-backdrop-filter: "blur(24px) saturate(1.25)"
+      lovelace-background: >-
+        radial-gradient(circle at 10% 0%, rgba(87, 111, 90, 0.58) 0, rgba(87, 111, 90, 0) 38%),
+        radial-gradient(circle at 94% 16%, rgba(145, 91, 52, 0.42) 0, rgba(145, 91, 52, 0) 34%),
+        linear-gradient(145deg, #1d1a16 0%, #171511 52%, #100f0d 100%) fixed
+      ha-card-background: "rgba(49, 45, 38, 0.58)"
+      card-background-color: "rgba(49, 45, 38, 0.58)"
+      ha-card-border-radius: "24px"
+      ha-card-border-width: "1px"
+      ha-card-border-color: "rgba(255, 247, 235, 0.12)"
+      ha-card-border: "1px solid rgba(255, 247, 235, 0.12)"
+      ha-card-box-shadow: "0 20px 46px rgba(0, 0, 0, 0.34), inset 0 1px 0 rgba(255, 255, 255, 0.10)"
+      soonup-glass-filter: "blur(24px) saturate(1.28)"
+      state-icon-color: "#9b968d"
+      state-icon-active-color: "#e0ad72"
+      paper-item-icon-active-color: "#e0ad72"
+      mush-rgb-state-light: "224, 173, 114"
+      mush-rgb-state-climate: "158, 190, 163"
+      mush-rgb-state-cover: "151, 166, 184"
+      mush-rgb-state-media-player: "199, 150, 183"
+      mush-card-primary-font-size: "15px"
+      mush-card-secondary-font-size: "13px"
+      mush-card-primary-line-height: "20px"
+      mush-card-secondary-line-height: "18px"
+      mush-chip-background: "rgba(255, 247, 235, 0.09)"
+      bubble-main-background-color: "rgba(49, 45, 38, 0.58)"
+      bubble-secondary-background-color: "rgba(255, 247, 235, 0.08)"
+      bubble-accent-color: "#a9bda4"
+      bubble-border-radius: "22px"
+      bubble-icon-border-radius: "16px"
+      bubble-box-shadow: "var(--ha-card-box-shadow)"
+
+  card-mod-card: |
+    ha-card {
+      background: var(--ha-card-background);
+      border: var(--ha-card-border);
+      box-shadow: var(--ha-card-box-shadow);
+      backdrop-filter: var(--soonup-glass-filter);
+      -webkit-backdrop-filter: var(--soonup-glass-filter);
+    }
+
+    :host(hui-heading-card) ha-card,
+    :host(mushroom-title-card) ha-card,
+    :host(mushroom-chips-card) ha-card,
+    :host(.text-only) ha-card {
+      background: transparent !important;
+      border: 0 !important;
+      box-shadow: none !important;
+      backdrop-filter: none !important;
+      -webkit-backdrop-filter: none !important;
+    }

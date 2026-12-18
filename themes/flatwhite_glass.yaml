@@ -1,6 +1,3 @@
-# Source-only theme. It is not loaded until an exact configuration rollout
-# and supported theme reload are separately reviewed and approved.
-
 Flatwhite Glass:
   modes:
     light:
